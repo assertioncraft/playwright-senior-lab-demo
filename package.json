@@ -1,0 +1,27 @@
+{
+  "name": "playwright-senior-lab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Playwright Senior Prep – Live Coding Lab: exercises, solutions and the local Sandbox App.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lab:app": "tsx lab/server.ts",
+    "lab:exercises": "tsx scripts/run-lab.ts exercises",
+    "lab:solutions": "tsx scripts/run-lab.ts solutions",
+    "lab:ui": "tsx scripts/run-lab.ts exercises --ui",
+    "lab:grade": "tsx scripts/grade-lab.ts",
+    "lab:grade:solutions": "tsx scripts/grade-lab.ts --solutions"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.1",
+    "@types/express": "^4.17.25",
+    "@types/node": "^22.14.0",
+    "express": "^4.22.3",
+    "tsx": "^4.21.0",
+    "zod": "^4.6.7"
+  }
+}

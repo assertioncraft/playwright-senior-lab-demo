@@ -1,0 +1,9 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+playwright-lab-report/
+blob-report/
+playwright/.auth/
+.env
+dist-standalone
